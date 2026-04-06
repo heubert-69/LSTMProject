@@ -1,0 +1,18 @@
+global:
+  scrape_interval: 5s 
+  scrape_timeout: 3s 
+
+
+scrape_configs:
+  - job_name: "main"
+    static_configs:
+      - targets: ["localhost:8001"]
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9001"]
+  - job_name: "grafana"
+    static_configs:
+      - targets: ["localhost:5454"]
+  - job_name: "worker"
+    static_configs:
+      - targets: ["localhost:8002"]
