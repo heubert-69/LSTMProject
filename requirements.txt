@@ -1,0 +1,16 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+streamlit==1.37.0
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+joblib==1.4.2
+xgboost==2.1.1
+matplotlib==3.9.1
+scipy==1.14.0
+pydantic==2.8.2
+requests==2.32.3
+lightgbm
+catboost
+arch_model
+statsmodels
